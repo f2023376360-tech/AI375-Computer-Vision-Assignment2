@@ -1,0 +1,6 @@
+image,file,objects,baseline TP,baseline FP,baseline mean conf,fine-tuned TP,fine-tuned FP,fine-tuned mean conf
+1,9999938_00000_d_0000450.jpg,7,0,0,,3,0,0.345
+2,9999938_00000_d_0000500.jpg,18,0,0,,13,1,0.498
+3,9999973_00000_d_0000128.jpg,34,6,5,0.39,12,7,0.539
+4,9999938_00000_d_0000386.jpg,48,0,0,,8,2,0.349
+5,0000074_12322_d_0000024.jpg,77,9,7,0.464,14,35,0.375

@@ -1,0 +1,11 @@
+,train,val,test
+pedestrian,11920,3128,21006
+people,4287,1837,6376
+bicycle,1749,438,1302
+car,23316,4735,28074
+van,3822,715,5771
+truck,2079,292,2659
+tricycle,786,346,530
+awning-tricycle,481,197,599
+bus,761,86,2940
+motor,4850,1718,5845

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "ultralytics": "8.4.245",
+  "opencv": "5.0.0",
+  "numpy": "2.5.3",
+  "os": "Linux",
+  "cpu_threads": 2,
+  "device": "CPU"
+}

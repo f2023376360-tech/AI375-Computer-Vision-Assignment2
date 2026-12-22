@@ -1,0 +1,15 @@
+{
+  "model": "yolov8n.pt",
+  "imgsz": 640,
+  "epochs": 10,
+  "batch": 8,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "lrf": 0.01,
+  "seed": 42,
+  "train_images": 1000,
+  "val_images": 200,
+  "test_images": 1610,
+  "best_epoch": 9,
+  "train_minutes": 76.7
+}
